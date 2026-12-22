@@ -5,9 +5,10 @@ map aan te passen en met één GitHub-commit te pushen naar
 `sokkenboer/zwevende-muse` (branch `main`). Muis haalt het
 bestand cache-busted op: elke 5 minuten, bij scherm
 aan/ontgrendelen, bij service-start en via de wekker.
-Nooit midden in een gesprek; wakker/trillen/zelf openen
-alleen als het scherm aan en ontgrendeld is, herhalen elke
-10 minuten tot gelezen, nachtelijk (23:00-07:00) stil
+Ophalen + stille melding mag tijdens gesprek;
+wakker/trillen/zelf openen
+alleen als het scherm aan en ontgrendeld is, stil heropenen na
+30 minuten tot gelezen (tril max 1 keer, geen pling), nachtelijk (23:00-07:00) stil
 behalve type `medicijnen`.
 
 ## Formaat
