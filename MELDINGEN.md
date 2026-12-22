@@ -59,3 +59,28 @@ Muse-app kan Muis niet overnemen. Eigen Android-
 toestemmingen van Muis (microfoon, contacten, direct
 bellen, meldingen, zweven, updates installeren)
 staan in Muis zelf met dezelfde knoppen.
+
+## GitHub-seintje (v4.31)
+
+Wacht er een Muse-/GitHub-goedkeuring (blauwe
+Toestaan-knop in de Muse-app) voor een bouw/push,
+dan zet Muse een seintje klaar:
+
+```json
+{"meldingen": [
+  {"id": "github-goedkeuring-UNIEK",
+   "type": "github",
+   "titel": "GitHub goedkeuring wacht in Muse-app",
+   "tekst": "Toestaan doe je in de Muse-app.",
+   "uitleg": "Tik in de Muse-app op Toestaan. Muis kan die goedkeuring niet overnemen; dit is alleen het seintje.",
+   "vanafMs": 0, "totMs": 0}]}
+```
+
+Ook `"vraag": "github"` (met type `toestemming`)
+telt als GitHub-seintje. Muis toont de vaste balk
+"GitHub goedkeuring wacht in Muse-app", rood
+puntje, geen pling (max 1 tril), en de balk blijft
+staan tot Robert op Gelezen tikt. Er staan bewust
+geen Toestaan/Weigeren-knoppen in Muis voor dit
+type: goedkeuren kan alleen in de Muse-app.
+Alleen generieke tekst, nooit codes/details.
