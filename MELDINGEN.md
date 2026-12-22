@@ -41,3 +41,20 @@ generieke, niet-gevoelige tekst: nooit codes, sleutels,
 deelcode, adressen, telefoonnummers of prive-details.
 Gevoelige inhoud hoort in de Muse-app zelf; de melding
 in Muis is alleen het seintje ("er staat iets klaar").
+
+## Toestemming vragen (v4.23)
+
+Een melding kan toestemming vragen met
+`"toestemming": true` (of `"vraag": "toestemming"`,
+of `"type": "toestemming"`). Muis toont dan onder de
+meldingenbalk blauwe **Toestaan** / **Weigeren**
+knoppen. Het antwoord onthoudt Muis alleen lokaal op
+het toestel; het komt nooit terug in dit publieke
+bestand. Tik op de balk toont alleen de uitleg; de
+melding verdwijnt pas na Toestaan of Weigeren.
+
+Eerlijke grens: Muse-/GitHub-goedkeuringen in de
+Muse-app kan Muis niet overnemen. Eigen Android-
+toestemmingen van Muis (microfoon, contacten, direct
+bellen, meldingen, zweven, updates installeren)
+staan in Muis zelf met dezelfde knoppen.
