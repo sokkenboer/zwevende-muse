@@ -9,7 +9,8 @@ Ophalen + stille melding mag tijdens gesprek;
 zelf vol in beeld openen (ook als muisje niet zweeft)
 alleen als het scherm aan en ontgrendeld is, stil heropenen
 tot gelezen, geen pling en geen tril, geen rood puntje,
-balk in het tekstvenster aanklikbaar
+balk in het tekstvenster aanklikbaar en volledig
+leesbaar (hoogte groeit mee, tekst nooit afgesneden)
 (Installeren/Gelezen/Toestaan/Weigeren), nachtelijk
 (23:00-08:00) stil behalve type `medicijnen`.
 Muisje stopt om 00:00 met zweven en gaat om 08:00
