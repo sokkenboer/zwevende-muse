@@ -1,5 +1,5 @@
 {
-  "versie": 4,
+  "versie": 5,
   "antwoordTimeoutMs": 8000,
   "vraagPogingen": 3,
   "begroetingOpnieuwMs": 1800000
