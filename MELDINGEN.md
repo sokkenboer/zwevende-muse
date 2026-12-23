@@ -8,7 +8,7 @@ aan/ontgrendelen, bij service-start en via de wekker.
 Ophalen + stille melding mag tijdens gesprek;
 wakker/trillen/zelf openen
 alleen als het scherm aan en ontgrendeld is, stil heropenen na
-30 minuten tot gelezen (tril max 1 keer, geen pling), nachtelijk (23:00-07:00) stil
+30 minuten tot gelezen (tril max 1 keer, geen pling), nachtelijk (23:00-08:00) stil
 behalve type `medicijnen`.
 
 ## Formaat
