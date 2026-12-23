@@ -3,8 +3,11 @@
 Muse zet een melding klaar door `meldingen.json` in deze
 map aan te passen en met één GitHub-commit te pushen naar
 `sokkenboer/zwevende-muse` (branch `main`). Muis haalt het
-bestand cache-busted op: elke 5 minuten, bij scherm
-aan/ontgrendelen, bij service-start en via de wekker.
+bestand cache-busted op (v4.44): direct bij openen
+van muisje, scherm aan/ontgrendelen, service-start
+en instellingen openen, daarna elke minuut en via
+de wekker. Analyse/github/toestemming/medicijnen
+staan altijd vooraan op de balk bovenin.
 Ophalen + stille melding mag tijdens gesprek;
 zelf vol in beeld openen (ook als muisje niet zweeft)
 alleen als het scherm aan en ontgrendeld is, stil heropenen
