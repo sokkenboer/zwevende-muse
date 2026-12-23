@@ -32,8 +32,8 @@ wakker maakt. Bij update zegt ze rustig:
 ]}
 ```
 
-- `type`: `video`, `update`, `ochtend`, `medicijnen` of
-  `algemeen`.
+- `type`: `video`, `update`, `ochtend`, `medicijnen`,
+  `analyse` of `algemeen`.
 - `id`: uniek per melding; gelezen ids onthoudt Muis op
   het toestel, dus dezelfde id komt nooit terug.
 - `vanafMs`/`totMs`: epoch-milliseconden. `0` = meteen /
@@ -113,3 +113,17 @@ gedeeld via het register, nooit in dit publieke
 bestand. Nachtstilte 23:00-08:00 voor updates/
 meldingen blijft, behalve medicijnen en behalve
 dat eerste gebruik zelf muisje wakker maakt.
+
+## Analyse-terugbericht (v4.43)
+
+Zegt Robert "Analyseer" tegen muisje, dan deelt muisje
+versleuteld chat, beeld, audiofragmenten, foutlog,
+toestelstatus, netwerk en mic-niveau met Muse
+(aan/uit per onderdeel in Muis-instellingen). Muse
+leest dat met `node ~/workspace/muisje-wensen/ophalen.mjs
+chat|beeld|audio|analyse` en zet het terugbericht als
+melding met `"type": "analyse"` in dit bestand, bijv.
+titel "Analyse klaar", tekst generiek, uitleg kort wat
+er fout ging en wat de fix is. Alleen generieke tekst,
+nooit codes of prive-details; details blijven in de
+Muse-app. De balk blijft staan tot Gelezen.
