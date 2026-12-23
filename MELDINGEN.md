@@ -6,10 +6,16 @@ map aan te passen en met één GitHub-commit te pushen naar
 bestand cache-busted op: elke 5 minuten, bij scherm
 aan/ontgrendelen, bij service-start en via de wekker.
 Ophalen + stille melding mag tijdens gesprek;
-wakker/trillen/zelf openen
-alleen als het scherm aan en ontgrendeld is, stil heropenen na
-30 minuten tot gelezen (tril max 1 keer, geen pling), nachtelijk (23:00-08:00) stil
-behalve type `medicijnen`.
+zelf vol in beeld openen (ook als muisje niet zweeft)
+alleen als het scherm aan en ontgrendeld is, stil heropenen
+tot gelezen, geen pling en geen tril, geen rood puntje,
+balk in het tekstvenster aanklikbaar
+(Installeren/Gelezen/Toestaan/Weigeren), nachtelijk
+(23:00-08:00) stil behalve type `medicijnen`.
+Muisje stopt om 00:00 met zweven en gaat om 08:00
+automatisch weer zweven, tenzij Robert haar eerder
+wakker maakt. Bij update zegt ze rustig:
+"Robert, er staat een update voor je klaar."
 
 ## Formaat
 
@@ -47,8 +53,8 @@ in Muis is alleen het seintje ("er staat iets klaar").
 
 Een melding kan toestemming vragen met
 `"toestemming": true` (of `"vraag": "toestemming"`,
-of `"type": "toestemming"`). Muis toont dan onder de
-meldingenbalk blauwe **Toestaan** / **Weigeren**
+of `"type": "toestemming"`). Muis toont dan in het
+tekstvenster onder de meldingenbalk blauwe **Toestaan** / **Weigeren**
 knoppen. Het antwoord onthoudt Muis alleen lokaal op
 het toestel; het komt nooit terug in dit publieke
 bestand. Tik op de balk toont alleen de uitleg; de
@@ -78,8 +84,9 @@ dan zet Muse een seintje klaar:
 
 Ook `"vraag": "github"` (met type `toestemming`)
 telt als GitHub-seintje. Muis toont de vaste balk
-"GitHub goedkeuring wacht in Muse-app", rood
-puntje, geen pling (max 1 tril), en de balk blijft
+"GitHub goedkeuring wacht in Muse-app", geen rood
+puntje, geen pling, geen tril, en de balk in het
+tekstvenster blijft
 staan tot Robert op Gelezen tikt. Er staan bewust
 geen Toestaan/Weigeren-knoppen in Muis voor dit
 type: goedkeuren kan alleen in de Muse-app.
