@@ -1,0 +1,6 @@
+{
+  "versie": 1,
+  "antwoordTimeoutMs": 12000,
+  "vraagPogingen": 1,
+  "begroetingOpnieuwMs": 1800000
+}
