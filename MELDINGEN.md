@@ -92,3 +92,18 @@ staan tot Robert op Gelezen tikt. Er staan bewust
 geen Toestaan/Weigeren-knoppen in Muis voor dit
 type: goedkeuren kan alleen in de Muse-app.
 Alleen generieke tekst, nooit codes/details.
+
+## Ochtendregistratie (v4.35)
+
+Telefoon en tablet tellen samen: de eerste
+ontgrendeling van de kalenderdag (na scherm uit/
+vergrendeld) is de ochtendstart, geen vaste
+starttijd, ook om 02:00. Muisje wordt op dat
+toestel wakker en gaat zweven, geen pling/tril;
+op het andere toestel geen dubbele ochtend.
+Alleen datum + tijd + toestelsoort (telefoon/
+tablet) wordt versleuteld onder de deelcode
+gedeeld via het register, nooit in dit publieke
+bestand. Nachtstilte 23:00-08:00 voor updates/
+meldingen blijft, behalve medicijnen en behalve
+dat eerste gebruik zelf muisje wakker maakt.
