@@ -93,12 +93,18 @@ geen Toestaan/Weigeren-knoppen in Muis voor dit
 type: goedkeuren kan alleen in de Muse-app.
 Alleen generieke tekst, nooit codes/details.
 
-## Ochtendregistratie (v4.35)
+## Ochtendregistratie (v4.35, vangnet v4.37)
 
 Telefoon en tablet tellen samen: de eerste
 ontgrendeling van de kalenderdag (na scherm uit/
 vergrendeld) is de ochtendstart, geen vaste
-starttijd, ook om 02:00. Muisje wordt op dat
+starttijd, ook om 02:00. Vangnet v4.37: mist de
+service het ontgrendel-seintje, dan registreert
+de eerste keer dat muisje of de Muis-instellingen
+die dag opent, de service start, of Robert
+terugkeert in de instellingen alsnog -- alleen
+met scherm aan en ontgrendeld en alleen als er
+vandaag nog geen registratie staat. Muisje wordt op dat
 toestel wakker en gaat zweven, geen pling/tril;
 op het andere toestel geen dubbele ochtend.
 Alleen datum + tijd + toestelsoort (telefoon/
