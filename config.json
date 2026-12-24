@@ -1,6 +1,11 @@
 {
-  "versie": 23,
+  "versie": 24,
   "antwoordTimeoutMs": 8000,
   "vraagPogingen": 3,
-  "begroetingOpnieuwMs": 1800000
+  "begroetingOpnieuwMs": 1800000,
+  "pinHervattenZonderPin": true,
+  "pinNaSchermUit": true,
+  "pinBlokAan": true,
+  "pinGraceMs": 120000,
+  "herstartGesprek": false
 }
