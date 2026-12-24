@@ -1,1 +1,1 @@
-{"antwoordTimeoutMs": 8000, "begroetingOpnieuwMs": 1800000, "herstartGesprek": false, "pinBlokAan": true, "pinGraceMs": 300000, "pinHervattenZonderPin": true, "pinNaSchermUit": true, "versie": 26, "vraagPogingen": 3}
+{"antwoordTimeoutMs": 8000, "begroetingOpnieuwMs": 1800000, "herstartGesprek": false, "pinBlokAan": true, "pinGraceMs": 300000, "pinHervattenZonderPin": true, "pinNaSchermUit": true, "versie": 27, "vraagPogingen": 3}
