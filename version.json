@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v9.2 RR pull-down updates/meldingen direct vers, RR knop startscherm, app-icoon origineel RR; web v3.9; pakket zelfde",
- "sha256": "49bda4421dba3d5529629836922127a9d016a40aa396730fd5541fb24cfe2025",
- "versionCode": 190,
- "versionName": "9.2"
+ "notes": "Action Center v9.3 groene balk klaar eruit, alleen updateknop, RR ziet zelf klaar; web v4.0; pakket zelfde",
+ "sha256": "ea607dde43108f954450dd2f6e341652786cba637e8715c719d73389a9c2209d",
+ "versionCode": 191,
+ "versionName": "9.3"
 }

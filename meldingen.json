@@ -27,7 +27,7 @@
    "details": [
     "GitHub-toestemming wordt ook in Action Center getoond. Tik op de GitHub-balk in Action Center, Muse-app opent, tik daar Toestaan. RR omlaag vegen haalt meldingen direct vers op."
    ],
-   "id": "github-toestemming-v92-20261225",
+   "id": "github-toestemming-v93-20261225",
    "tekst": "GitHub toestemming: tik balk in Action Center, Muse opent voor Toestaan.",
    "titel": "GitHub toestemming in Action Center",
    "totMs": 1798498740000,
@@ -43,34 +43,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.2. Test: RR omlaag vegen updates/meldingen direct, RR knop, app-icoon RR."
+    "Tik op deze stap, Drive opent. Installeer v9.3. Test: geen groene balk, alleen lichtblauwe updateknop; na installeren verdwijnt de update-stap vanzelf."
    ],
-   "id": "update-v92-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v9.2 installeren.",
-   "titel": "Action Center v9.2 installeren \u2014 telefoon",
+   "id": "update-v93-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v9.3 installeren.",
+   "titel": "Action Center v9.3 installeren \u2014 telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.2 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1TF1BRyn8oG4fX2xIb16Rjctn6N95oXgy/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.3 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1FshFGvMLeGj8SwjpLnxdrhcz29FHEcRJ/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1TF1BRyn8oG4fX2xIb16Rjctn6N95oXgy/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1FshFGvMLeGj8SwjpLnxdrhcz29FHEcRJ/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.2. Test: RR omlaag vegen updates/meldingen direct, RR knop, app-icoon RR."
+    "Tik op deze stap, Drive opent. Installeer v9.3. Test: geen groene balk, alleen lichtblauwe updateknop; na installeren verdwijnt de update-stap vanzelf."
    ],
-   "id": "update-v92-tablet-20261225",
-   "tekst": "Tablet: Action Center v9.2 installeren.",
-   "titel": "Action Center v9.2 installeren \u2014 tablet",
+   "id": "update-v93-tablet-20261225",
+   "tekst": "Tablet: Action Center v9.3 installeren.",
+   "titel": "Action Center v9.3 installeren \u2014 tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.2 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1TF1BRyn8oG4fX2xIb16Rjctn6N95oXgy/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.3 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1FshFGvMLeGj8SwjpLnxdrhcz29FHEcRJ/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1TF1BRyn8oG4fX2xIb16Rjctn6N95oXgy/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1FshFGvMLeGj8SwjpLnxdrhcz29FHEcRJ/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
