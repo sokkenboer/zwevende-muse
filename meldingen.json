@@ -10,7 +10,7 @@
    ],
    "id": "sleutel-invullen-tablet-20261225-1029",
    "tekst": "Tablet: sleutel invullen in Action Center, daarna Live testen.",
-   "titel": "Sleutel invullen \u2014 tablet",
+   "titel": "Sleutel invullen — tablet",
    "totMs": 1798412340000,
    "type": "algemeen",
    "uitleg": "1) Deelcode plakken onder Sleutel en Deelcode bewaren. 2) Kijk of Sleutel ontbreekt verdwijnt (sleutel komt versleuteld mee). 3) Zo niet: Sleutel halen bij Google AI Studio, plakken, Sleutel bewaren. 4) Test Live: vraag Wat moet ik nog doen.",
@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v10.2. Test: potlood/microfoon vaste plaats per scherm, eerste X chat in RR vak met potlood rechtsonder terug, tweede X sluiten, swipe omlaag afsluiten, tekstbalk vrij boven toetsenbord."
+    "Tik op deze stap, Drive opent. Installeer v10.3. Test: typen openen geen hallo/geen luisterend, typ 🌸, heb je me gemist, stand lava."
    ],
-   "id": "update-v102-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v10.2 installeren.",
-   "titel": "Action Center v10.2 installeren \u2014 telefoon",
+   "id": "update-v103-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v10.3 installeren.",
+   "titel": "Action Center v10.3 installeren — telefoon",
    "totMs": 1798671540000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v10.2 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1E5MHR1NEh-2BKQ1UY5wFkm3_uL7pdyV3/view?usp=drivesdk",
+   "uitleg": "1) Action Center v10.3 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1gdXhq9jyMMQBsSAClsokNPVhZckXd8mr/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1E5MHR1NEh-2BKQ1UY5wFkm3_uL7pdyV3/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1gdXhq9jyMMQBsSAClsokNPVhZckXd8mr/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v10.2. Test: potlood/microfoon vaste plaats per scherm, eerste X chat in RR vak met potlood rechtsonder terug, tweede X sluiten, swipe omlaag afsluiten, tekstbalk vrij boven toetsenbord."
+    "Tik op deze stap, Drive opent. Installeer v10.3. Test: typen openen geen hallo/geen luisterend, typ 🌸, heb je me gemist, stand lava."
    ],
-   "id": "update-v102-tablet-20261225",
-   "tekst": "Tablet: Action Center v10.2 installeren.",
-   "titel": "Action Center v10.2 installeren \u2014 tablet",
+   "id": "update-v103-tablet-20261225",
+   "tekst": "Tablet: Action Center v10.3 installeren.",
+   "titel": "Action Center v10.3 installeren — tablet",
    "totMs": 1798671540000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v10.2 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1E5MHR1NEh-2BKQ1UY5wFkm3_uL7pdyV3/view?usp=drivesdk",
+   "uitleg": "1) Action Center v10.3 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1gdXhq9jyMMQBsSAClsokNPVhZckXd8mr/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1E5MHR1NEh-2BKQ1UY5wFkm3_uL7pdyV3/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1gdXhq9jyMMQBsSAClsokNPVhZckXd8mr/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }

@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v10.2 potlood microfoon vaste plaats per scherm openen chat-vak typen dicteren potlood zichtbaar terug na X swipe omlaag echt sluiten X echt werken eerste chat RR vak tweede sluiten tekstbalk vrij boven toetsenbord logknop Muse vol scherm; web v4.9; pakket zelfde",
- "sha256": "c239e708679e1445d3af1e5bf67a700ca3f43b8a88d528dafd9852742ba56f8e",
- "versionCode": 200,
- "versionName": "10.2"
+ "notes": "Action Center v10.3 typstand stil microfoon uit geen hallo geen luisterend emoji zonder vinkje gemist persoonlijk lava stand Fleur roze heet plagen mag standaard beschaafd; web v5.0; pakket zelfde",
+ "sha256": "cc2251c004749d5f44e1943920a9be9669c82669479f0fd271cc8b4f83c0225c",
+ "versionCode": 201,
+ "versionName": "10.3"
 }
