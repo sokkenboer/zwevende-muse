@@ -25,32 +25,32 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.2 op je telefoon en open hem daarna. Fix: Start zweven sluit niet meer af, titel Zwevende Muis v2.2 web volledig zichtbaar, Bezig verdwijnt. Test: tik Start zweven, muisje verschijnt en blijft; tik op muisje, ze opent en sluit niet af."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.3 op je telefoon en open hem daarna. Nieuw: standaard paarse rand met zelfde animatie; persoonlijk roze rand met bloemetje en zitzak-animatie, geen naam in beeld. Sluiten of stop: bubbels weg en weer standaard. Test: open muisje (paars), zeg de persoonlijke naam (roze + bloemetje), zeg Muse (paars terug), sluit met rood kruis en open opnieuw (paars, geen oude bubbels)."
    ],
-   "id": "update-v72-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v7.2 installeren.",
-   "titel": "Zwevende Muis v7.2 installeren — telefoon",
+   "id": "update-v73-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v7.3 installeren.",
+   "titel": "Zwevende Muis v7.3 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v7.2 installeren via Drive.",
+   "uitleg": "1) Zwevende Muis v7.3 installeren via Drive.",
    "urls": [
-    "https://drive.google.com/file/d/1ZuJLVyho_2kFMs4sVpvw5ROZXVHfTY6J/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1VNf5z57KzS-wkTQfjkPZG-Pek65iOvPU/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.2 op je tablet en open hem daarna. Fix: Start zweven sluit niet meer af, titel Zwevende Muis v2.2 web volledig zichtbaar, Bezig verdwijnt. Test: tik Start zweven, muisje verschijnt en blijft; tik op muisje, ze opent en sluit niet af."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.3 op je tablet en open hem daarna. Nieuw: standaard paarse rand met zelfde animatie; persoonlijk roze rand met bloemetje en zitzak-animatie, geen naam in beeld. Sluiten of stop: bubbels weg en weer standaard. Test: open muisje (paars), zeg de persoonlijke naam (roze + bloemetje), zeg Muse (paars terug), sluit met rood kruis en open opnieuw (paars, geen oude bubbels)."
    ],
-   "id": "update-v72-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v7.2 installeren.",
-   "titel": "Zwevende Muis v7.2 installeren — tablet",
+   "id": "update-v73-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v7.3 installeren.",
+   "titel": "Zwevende Muis v7.3 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v7.2 installeren via Drive.",
+   "uitleg": "1) Zwevende Muis v7.3 installeren via Drive.",
    "urls": [
-    "https://drive.google.com/file/d/1ZuJLVyho_2kFMs4sVpvw5ROZXVHfTY6J/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1VNf5z57KzS-wkTQfjkPZG-Pek65iOvPU/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }

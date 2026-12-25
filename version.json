@@ -1,1 +1,7 @@
-{"apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64", "notes": "v7.2 fix: Start zweven sloot app af (brug-recursie StackOverflow), titel webscherm v2.2 volledig, Bezig verdwijnt na actie", "sha256": "25b489e05a1445d3db0f33a3ae88b3e13c58abc093e0c8f36d9dc2605ca39d7f", "versionCode": 170, "versionName": "7.2"}
+{
+ "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
+ "notes": "v7.3 kleur/animatie per stand: standaard paarse rand zelfde animatie, persoonlijk roze rand + bloemetje + zitzak-animatie, geen naam in beeld, sluiten/stop bubbels weg en standaard",
+ "sha256": "70fe1005a4905fefada9c90bcaabcb348df6c085109ce563fd32dadd13619d4d",
+ "versionCode": 171,
+ "versionName": "7.3"
+}
