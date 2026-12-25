@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "v7.4 web fase 3 + web v2.3: bubbels/status/stand in webscherm, Live/Praat omhulsel, rood kruis/stop reset paars, geen naam in beeld, stem blijft Android",
- "sha256": "fc45becd68468fe5e627e53e99a6e887c7967cb812670901102f6f9f264941ed",
- "versionCode": 172,
- "versionName": "7.4"
+ "notes": "v7.5 stap-klik fix + web v2.4: lichtblauwe stap opent Drive extern met status, urls[0] fallback",
+ "sha256": "284e5c4c31f1d1f7c6f290a23c4544c2c26c7d98022c64a539ab65bd2d4dc3e6",
+ "versionCode": 173,
+ "versionName": "7.5"
 }

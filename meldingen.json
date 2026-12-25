@@ -25,32 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.4 op je telefoon en open hem daarna. Nieuw: bubbels, status en stand staan nu ook in het webscherm (paars standaard, roze met bloemetje, geen naam in beeld). Stem blijft in de app. Test: tik Live, praat even, open het webscherm en kijk of bubbels/status er staan; tik het rode kruis in het webscherm en kijk of bubbels weg zijn en de rand weer paars is."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.5 op je telefoon en open hem daarna. Nieuw: lichtblauwe stap-knop opent Drive echt (status Drive opent), detail ook aanklikbaar. Test: tik de stap en kijk of Drive opent."
    ],
-   "id": "update-v74-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v7.4 installeren.",
-   "titel": "Zwevende Muis v7.4 installeren — telefoon",
+   "id": "update-v75-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v7.5 installeren.",
+   "titel": "Zwevende Muis v7.5 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v7.4 installeren via Drive.",
+   "uitleg": "1) Zwevende Muis v7.5 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1F387MjwJd0FWacBMFQ170NXp0a4w1a_s/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1MVf1hsVT9xB4TPDfWhXhkAIS2kLjgSFp/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1F387MjwJd0FWacBMFQ170NXp0a4w1a_s/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.4 op je tablet en open hem daarna. Nieuw: bubbels, status en stand staan nu ook in het webscherm (paars standaard, roze met bloemetje, geen naam in beeld). Stem blijft in de app. Test: tik Live, praat even, open het webscherm en kijk of bubbels/status er staan; tik het rode kruis in het webscherm en kijk of bubbels weg zijn en de rand weer paars is."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.5 op je tablet en open hem daarna. Nieuw: lichtblauwe stap-knop opent Drive echt (status Drive opent), detail ook aanklikbaar. Test: tik de stap en kijk of Drive opent."
    ],
-   "id": "update-v74-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v7.4 installeren.",
-   "titel": "Zwevende Muis v7.4 installeren — tablet",
+   "id": "update-v75-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v7.5 installeren.",
+   "titel": "Zwevende Muis v7.5 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v7.4 installeren via Drive.",
+   "uitleg": "1) Zwevende Muis v7.5 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1F387MjwJd0FWacBMFQ170NXp0a4w1a_s/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1MVf1hsVT9xB4TPDfWhXhkAIS2kLjgSFp/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1F387MjwJd0FWacBMFQ170NXp0a4w1a_s/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
