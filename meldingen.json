@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.6 op je telefoon en open hem daarna. Nieuw: muisje standaard blauw, Fleur roze met bloemetje (geen naam), Muse paars. Sluiten en opnieuw openen is weer blauw. Test: open muisje (blauw), zeg Fleur (roze), zeg Muse (paars)."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.7 op je telefoon en open hem daarna. Nieuw: typen in het webscherm, typeveld onder de bubbels met Verzenden. Test: typ iets aan Muse en tik Verzenden, je bubbel staat meteen in beeld en het antwoord komt eronder."
    ],
-   "id": "update-v76-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v7.6 installeren.",
-   "titel": "Zwevende Muis v7.6 installeren — telefoon",
+   "id": "update-v77-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v7.7 installeren.",
+   "titel": "Zwevende Muis v7.7 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v7.6 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1yDWMjZWDaUBo6MVocPYIQy9u9jOSggB9/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v7.7 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1J5BO_gil5Xq8UYmtWVFA21x74pQJy1ws/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1yDWMjZWDaUBo6MVocPYIQy9u9jOSggB9/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1J5BO_gil5Xq8UYmtWVFA21x74pQJy1ws/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.6 op je tablet en open hem daarna. Nieuw: muisje standaard blauw, Fleur roze met bloemetje (geen naam), Muse paars. Sluiten en opnieuw openen is weer blauw. Test: open muisje (blauw), zeg Fleur (roze), zeg Muse (paars)."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.7 op je tablet en open hem daarna. Nieuw: typen in het webscherm, typeveld onder de bubbels met Verzenden. Test: typ iets aan Muse en tik Verzenden, je bubbel staat meteen in beeld en het antwoord komt eronder."
    ],
-   "id": "update-v76-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v7.6 installeren.",
-   "titel": "Zwevende Muis v7.6 installeren — tablet",
+   "id": "update-v77-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v7.7 installeren.",
+   "titel": "Zwevende Muis v7.7 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v7.6 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1yDWMjZWDaUBo6MVocPYIQy9u9jOSggB9/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v7.7 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1J5BO_gil5Xq8UYmtWVFA21x74pQJy1ws/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1yDWMjZWDaUBo6MVocPYIQy9u9jOSggB9/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1J5BO_gil5Xq8UYmtWVFA21x74pQJy1ws/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
