@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.4. Test: kader onderkant heel, tekstvak groter, tekstbalk tegen onderkant, min niet over X, microfoon klik blijft luisteren."
+    "Tik op deze stap, Drive opent. Installeer v9.5. Test: GitHub-balk is weg, geen groene balk, kader onderkant heel."
    ],
-   "id": "update-v94-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v9.4 installeren.",
-   "titel": "Action Center v9.4 installeren \u2014 telefoon",
+   "id": "update-v95-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v9.5 installeren.",
+   "titel": "Action Center v9.5 installeren \u2014 telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.4 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1Mg5aqThj03deef7onNi4JYGHPTA1C1bU/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.5 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1cL0aaS4nDMpJzc9kAVydY39V_nR0JKM8/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1Mg5aqThj03deef7onNi4JYGHPTA1C1bU/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1cL0aaS4nDMpJzc9kAVydY39V_nR0JKM8/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.4. Test: kader onderkant heel, tekstvak groter, tekstbalk tegen onderkant, min niet over X, microfoon klik blijft luisteren."
+    "Tik op deze stap, Drive opent. Installeer v9.5. Test: GitHub-balk is weg, geen groene balk, kader onderkant heel."
    ],
-   "id": "update-v94-tablet-20261225",
-   "tekst": "Tablet: Action Center v9.4 installeren.",
-   "titel": "Action Center v9.4 installeren \u2014 tablet",
+   "id": "update-v95-tablet-20261225",
+   "tekst": "Tablet: Action Center v9.5 installeren.",
+   "titel": "Action Center v9.5 installeren \u2014 tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.4 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1Mg5aqThj03deef7onNi4JYGHPTA1C1bU/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.5 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1cL0aaS4nDMpJzc9kAVydY39V_nR0JKM8/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1Mg5aqThj03deef7onNi4JYGHPTA1C1bU/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1cL0aaS4nDMpJzc9kAVydY39V_nR0JKM8/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
