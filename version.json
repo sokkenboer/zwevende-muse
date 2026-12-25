@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v10.1 tekstbalk vrij boven toetsenbord telefoon tablet X eerste chat RR vak tweede sluiten lang indrukken optie venster swipe omlaag afsluiten logknop Muse vol scherm; web v4.8; pakket zelfde",
- "sha256": "9f4241c433c245a5c1c048fde659b9ee3bece1558f48a898d9ba2b3d46412b51",
- "versionCode": 199,
- "versionName": "10.1"
+ "notes": "Action Center v10.2 potlood microfoon vaste plaats per scherm openen chat-vak typen dicteren potlood zichtbaar terug na X swipe omlaag echt sluiten X echt werken eerste chat RR vak tweede sluiten tekstbalk vrij boven toetsenbord logknop Muse vol scherm; web v4.9; pakket zelfde",
+ "sha256": "c239e708679e1445d3af1e5bf67a700ca3f43b8a88d528dafd9852742ba56f8e",
+ "versionCode": 200,
+ "versionName": "10.2"
 }

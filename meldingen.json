@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v10.1. Test: tekstbalk vrij boven toetsenbord, eerste X chat in RR vak, tweede X sluiten, lang indrukken optie venster, swipe omlaag afsluiten."
+    "Tik op deze stap, Drive opent. Installeer v10.2. Test: potlood/microfoon vaste plaats per scherm, eerste X chat in RR vak met potlood rechtsonder terug, tweede X sluiten, swipe omlaag afsluiten, tekstbalk vrij boven toetsenbord."
    ],
-   "id": "update-v101-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v10.1 installeren.",
-   "titel": "Action Center v10.1 installeren \u2014 telefoon",
-   "totMs": 1798585140000,
+   "id": "update-v102-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v10.2 installeren.",
+   "titel": "Action Center v10.2 installeren \u2014 telefoon",
+   "totMs": 1798671540000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v10.1 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/12Br1LHcekt5rSdbrR_R7oEaJGsYLKbWw/view?usp=drivesdk",
+   "uitleg": "1) Action Center v10.2 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1E5MHR1NEh-2BKQ1UY5wFkm3_uL7pdyV3/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/12Br1LHcekt5rSdbrR_R7oEaJGsYLKbWw/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1E5MHR1NEh-2BKQ1UY5wFkm3_uL7pdyV3/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v10.1. Test: tekstbalk vrij boven toetsenbord, eerste X chat in RR vak, tweede X sluiten, lang indrukken optie venster, swipe omlaag afsluiten."
+    "Tik op deze stap, Drive opent. Installeer v10.2. Test: potlood/microfoon vaste plaats per scherm, eerste X chat in RR vak met potlood rechtsonder terug, tweede X sluiten, swipe omlaag afsluiten, tekstbalk vrij boven toetsenbord."
    ],
-   "id": "update-v101-tablet-20261225",
-   "tekst": "Tablet: Action Center v10.1 installeren.",
-   "titel": "Action Center v10.1 installeren \u2014 tablet",
-   "totMs": 1798585140000,
+   "id": "update-v102-tablet-20261225",
+   "tekst": "Tablet: Action Center v10.2 installeren.",
+   "titel": "Action Center v10.2 installeren \u2014 tablet",
+   "totMs": 1798671540000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v10.1 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/12Br1LHcekt5rSdbrR_R7oEaJGsYLKbWw/view?usp=drivesdk",
+   "uitleg": "1) Action Center v10.2 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1E5MHR1NEh-2BKQ1UY5wFkm3_uL7pdyV3/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/12Br1LHcekt5rSdbrR_R7oEaJGsYLKbWw/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1E5MHR1NEh-2BKQ1UY5wFkm3_uL7pdyV3/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
