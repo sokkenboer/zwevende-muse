@@ -10,7 +10,7 @@
    ],
    "id": "sleutel-invullen-tablet-20261225-1029",
    "tekst": "Tablet: sleutel invullen in Action Center, daarna Live testen.",
-   "titel": "Sleutel invullen \u2014 tablet",
+   "titel": "Sleutel invullen — tablet",
    "totMs": 1798412340000,
    "type": "algemeen",
    "uitleg": "1) Deelcode plakken onder Sleutel en Deelcode bewaren. 2) Kijk of Sleutel ontbreekt verdwijnt (sleutel komt versleuteld mee). 3) Zo niet: Sleutel halen bij Google AI Studio, plakken, Sleutel bewaren. 4) Test Live: vraag Wat moet ik nog doen.",
@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.9. Test: RR openen muisje standaard uit, Start zweven, lang indrukken zwevende knop optie venster App openen Stop zweven Sluiten."
+    "Tik op deze stap, Drive opent. Installeer v10.0. Test: eerste X deze chat in RR vak, tweede X sluiten, swipe omlaag afsluiten, logknop Muse vol scherm."
    ],
-   "id": "update-v99-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v9.9 installeren.",
-   "titel": "Action Center v9.9 installeren \u2014 telefoon",
+   "id": "update-v100-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v10.0 installeren.",
+   "titel": "Action Center v10.0 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.9 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1VbtiHj6-2DUKfpkU7b26x1PjiibabKFZ/view?usp=drivesdk",
+   "uitleg": "1) Action Center v10.0 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1Obhf5vrjdJXjqqGblWIS2FV9Ojb33zZX/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1VbtiHj6-2DUKfpkU7b26x1PjiibabKFZ/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1Obhf5vrjdJXjqqGblWIS2FV9Ojb33zZX/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.9. Test: RR openen muisje standaard uit, Start zweven, lang indrukken zwevende knop optie venster App openen Stop zweven Sluiten."
+    "Tik op deze stap, Drive opent. Installeer v10.0. Test: eerste X deze chat in RR vak, tweede X sluiten, swipe omlaag afsluiten, logknop Muse vol scherm."
    ],
-   "id": "update-v99-tablet-20261225",
-   "tekst": "Tablet: Action Center v9.9 installeren.",
-   "titel": "Action Center v9.9 installeren \u2014 tablet",
+   "id": "update-v100-tablet-20261225",
+   "tekst": "Tablet: Action Center v10.0 installeren.",
+   "titel": "Action Center v10.0 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.9 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1VbtiHj6-2DUKfpkU7b26x1PjiibabKFZ/view?usp=drivesdk",
+   "uitleg": "1) Action Center v10.0 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1Obhf5vrjdJXjqqGblWIS2FV9Ojb33zZX/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1VbtiHj6-2DUKfpkU7b26x1PjiibabKFZ/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1Obhf5vrjdJXjqqGblWIS2FV9Ojb33zZX/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }

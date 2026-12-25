@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v9.9 muisje standaard uit bij opstarten RR; zwevende knop optie venster onderste 3 Muse App openen Stop zweven Sluiten; web v4.6; pakket zelfde",
- "sha256": "0e845c6b0f149645cb1948efe4795f0bbb926c345006c515e3d32af76c5014b2",
- "versionCode": 197,
- "versionName": "9.9"
+ "notes": "Action Center v10.0 X doet niets fix eerste X deze chat in RR vak zichtbaar tweede X sluiten swipe omlaag afsluiten logknop Muse vol scherm; web v4.7; pakket zelfde",
+ "sha256": "e4db3e1dba95a4359375eec7dd996663da5bba668613bacca5fbfc85ee6256ad",
+ "versionCode": 198,
+ "versionName": "10.0"
 }
