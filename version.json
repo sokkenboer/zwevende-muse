@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v9.7 automatisch per toestel balk vrij kader niet leeg mic balk weg; web v4.4; pakket zelfde",
- "sha256": "60050346146487370fb481a41ca4301a3d7f7936c8452a625a2f1517ea2e8ff4",
- "versionCode": 195,
- "versionName": "9.7"
+ "notes": "Action Center v9.8 logknop naast X complete log Muse vol scherm; X chat in RR vak niet Muse-app; weer direct lokaal; animatie blijft Praat muisje kopie Live direct; web v4.5; pakket zelfde",
+ "sha256": "1aeebc116702e631d5480b5d0ae7b8d082a85360e4ee6784ee783510996f20d6",
+ "versionCode": 196,
+ "versionName": "9.8"
 }

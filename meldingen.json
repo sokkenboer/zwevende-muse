@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.7. Test: Praat met Muse, potlood balk vrij boven toetsenbord, kader niet leeg groot, microfoon balk weg, X snel naar deze chat."
+    "Tik op deze stap, Drive opent. Installeer v9.8. Test: Praat met Muse animatie blijft Live direct, log-icoon naast X, X chat in RR vak, weer in Enschede direct."
    ],
-   "id": "update-v97-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v9.7 installeren.",
-   "titel": "Action Center v9.7 installeren \u2014 telefoon",
+   "id": "update-v98-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v9.8 installeren.",
+   "titel": "Action Center v9.8 installeren \u2014 telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.7 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1Ok4I_Qsi4dPDdeS0-v7dHOAOutPRYSgI/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.8 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1ZvEGnbHB0T6SIggA7ADERRjDmXhNyCDY/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1Ok4I_Qsi4dPDdeS0-v7dHOAOutPRYSgI/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1ZvEGnbHB0T6SIggA7ADERRjDmXhNyCDY/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.7. Test: Praat met Muse, potlood balk vrij boven toetsenbord, kader niet leeg groot, microfoon balk weg, X snel naar deze chat."
+    "Tik op deze stap, Drive opent. Installeer v9.8. Test: Praat met Muse animatie blijft Live direct, log-icoon naast X, X chat in RR vak, weer in Enschede direct."
    ],
-   "id": "update-v97-tablet-20261225",
-   "tekst": "Tablet: Action Center v9.7 installeren.",
-   "titel": "Action Center v9.7 installeren \u2014 tablet",
+   "id": "update-v98-tablet-20261225",
+   "tekst": "Tablet: Action Center v9.8 installeren.",
+   "titel": "Action Center v9.8 installeren \u2014 tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.7 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1Ok4I_Qsi4dPDdeS0-v7dHOAOutPRYSgI/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.8 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1ZvEGnbHB0T6SIggA7ADERRjDmXhNyCDY/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1Ok4I_Qsi4dPDdeS0-v7dHOAOutPRYSgI/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1ZvEGnbHB0T6SIggA7ADERRjDmXhNyCDY/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
