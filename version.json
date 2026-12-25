@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v9.3 groene balk klaar eruit, alleen updateknop, RR ziet zelf klaar; web v4.0; pakket zelfde",
- "sha256": "ea607dde43108f954450dd2f6e341652786cba637e8715c719d73389a9c2209d",
- "versionCode": 191,
- "versionName": "9.3"
+ "notes": "Action Center v9.4 kader rand onderkant heel, tekstvak groter, tekstbalk tegen onderkant, min niet over X, microfoon springt niet terug; web v4.1; pakket zelfde",
+ "sha256": "568c5b5bc8cc16a7a5354ada153d5e682ad17e75dcce8ddcf32bc4b9b88c5e9d",
+ "versionCode": 192,
+ "versionName": "9.4"
 }
