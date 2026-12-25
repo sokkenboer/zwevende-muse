@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v10.0 X doet niets fix eerste X deze chat in RR vak zichtbaar tweede X sluiten swipe omlaag afsluiten logknop Muse vol scherm; web v4.7; pakket zelfde",
- "sha256": "e4db3e1dba95a4359375eec7dd996663da5bba668613bacca5fbfc85ee6256ad",
- "versionCode": 198,
- "versionName": "10.0"
+ "notes": "Action Center v10.1 tekstbalk vrij boven toetsenbord telefoon tablet X eerste chat RR vak tweede sluiten lang indrukken optie venster swipe omlaag afsluiten logknop Muse vol scherm; web v4.8; pakket zelfde",
+ "sha256": "9f4241c433c245a5c1c048fde659b9ee3bece1558f48a898d9ba2b3d46412b51",
+ "versionCode": 199,
+ "versionName": "10.1"
 }
