@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "v8.8 muisje kopie onder Praat met Muse knop, geen apart gedrag, potlood invoerveld boven toetsenbord; web v3.5",
- "sha256": "4aaa7cbb357eb466d72f7ec64f4894f0c6b0a81817b71071845b429a01c5fbb2",
- "versionCode": 186,
- "versionName": "8.8"
+ "notes": "v8.9 tekstveld groter typen, potlood uit beeld, microfoon linkerbovenhoek, alleen updateknop geen tekst eronder; web v3.6",
+ "sha256": "e410810147bcefa26a308b742502496b78906dcfc58c3d79971db8bd76e2a3e7",
+ "versionCode": 187,
+ "versionName": "8.9"
 }

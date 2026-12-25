@@ -27,7 +27,7 @@
    "details": [
     "GitHub-toestemming wordt ook in Muis getoond. Tik op de GitHub-balk in Muis, Muse-app opent, tik daar Toestaan."
    ],
-   "id": "github-toestemming-v88-20261225",
+   "id": "github-toestemming-v89-20261225",
    "tekst": "GitHub toestemming: tik balk in Muis, Muse opent voor Toestaan.",
    "titel": "GitHub toestemming in Muis",
    "totMs": 1798498740000,
@@ -43,34 +43,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v8.8. Test: Praat met Muse knop opent muisje zelf, potlood invoerveld boven toetsenbord."
+    "Tik op deze stap, Drive opent. Installeer v8.9. Test: potlood typen groter veld, potlood weg, microfoon linkerbovenhoek, X rechtsboven."
    ],
-   "id": "update-v88-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v8.8 installeren.",
-   "titel": "Zwevende Muis v8.8 installeren — telefoon",
+   "id": "update-v89-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v8.9 installeren.",
+   "titel": "Zwevende Muis v8.9 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.8 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1nysRqJcb4s9kEOLJDI0tU3SbB4Nup0wA/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v8.9 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1OYp7_prUJn-MdoSFW2AbbYPpAA8l2_1y/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1nysRqJcb4s9kEOLJDI0tU3SbB4Nup0wA/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1OYp7_prUJn-MdoSFW2AbbYPpAA8l2_1y/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v8.8. Test: Praat met Muse knop opent muisje zelf, potlood invoerveld boven toetsenbord."
+    "Tik op deze stap, Drive opent. Installeer v8.9. Test: potlood typen groter veld, potlood weg, microfoon linkerbovenhoek, X rechtsboven."
    ],
-   "id": "update-v88-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v8.8 installeren.",
-   "titel": "Zwevende Muis v8.8 installeren — tablet",
+   "id": "update-v89-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v8.9 installeren.",
+   "titel": "Zwevende Muis v8.9 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.8 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1nysRqJcb4s9kEOLJDI0tU3SbB4Nup0wA/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v8.9 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1OYp7_prUJn-MdoSFW2AbbYPpAA8l2_1y/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1nysRqJcb4s9kEOLJDI0tU3SbB4Nup0wA/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1OYp7_prUJn-MdoSFW2AbbYPpAA8l2_1y/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
