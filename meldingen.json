@@ -27,7 +27,7 @@
    "details": [
     "GitHub-toestemming wordt ook in Action Center getoond. Tik op de GitHub-balk in Action Center, Muse-app opent, tik daar Toestaan."
    ],
-   "id": "github-toestemming-v90-20261225",
+   "id": "github-toestemming-v91-20261225",
    "tekst": "GitHub toestemming: tik balk in Action Center, Muse opent voor Toestaan.",
    "titel": "GitHub toestemming in Action Center",
    "totMs": 1798498740000,
@@ -43,34 +43,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.0. Test: Action Center naam, RR-logo ervoor, paarse band gecentreerd."
+    "Tik op deze stap, Drive opent. Installeer v9.1. Test: Praat met Muse kaal zonder animatie, potlood/microfoon, X rechtsboven snel chat, Hallo direct."
    ],
-   "id": "update-v90-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v9.0 installeren.",
-   "titel": "Action Center v9.0 installeren — telefoon",
+   "id": "update-v91-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v9.1 installeren.",
+   "titel": "Action Center v9.1 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.0 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1y2iWbRJG6pMO2vmZuuK9tOqfDm6Xa4bw/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.1 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1J_151_kc8HGoYuaNdNKn_vOoakZ4AtSM/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1y2iWbRJG6pMO2vmZuuK9tOqfDm6Xa4bw/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1J_151_kc8HGoYuaNdNKn_vOoakZ4AtSM/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.0. Test: Action Center naam, RR-logo ervoor, paarse band gecentreerd."
+    "Tik op deze stap, Drive opent. Installeer v9.1. Test: Praat met Muse kaal zonder animatie, potlood/microfoon, X rechtsboven snel chat, Hallo direct."
    ],
-   "id": "update-v90-tablet-20261225",
-   "tekst": "Tablet: Action Center v9.0 installeren.",
-   "titel": "Action Center v9.0 installeren — tablet",
+   "id": "update-v91-tablet-20261225",
+   "tekst": "Tablet: Action Center v9.1 installeren.",
+   "titel": "Action Center v9.1 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.0 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1y2iWbRJG6pMO2vmZuuK9tOqfDm6Xa4bw/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.1 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1J_151_kc8HGoYuaNdNKn_vOoakZ4AtSM/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1y2iWbRJG6pMO2vmZuuK9tOqfDm6Xa4bw/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1J_151_kc8HGoYuaNdNKn_vOoakZ4AtSM/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }

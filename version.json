@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v9.0 naam/logo/paarse band; web v3.7; pakket zelfde",
- "sha256": "e4a5e4326f2060feef9248d19b5875d90dffb29dea3e65f15bfbe0aa16701219",
- "versionCode": 188,
- "versionName": "9.0"
+ "notes": "Action Center v9.1 Praat met Muse kaal zonder animatie X rechtsboven snel chat; web v3.8; pakket zelfde",
+ "sha256": "94aab5a394e5dc96d0120d52abbe16be0bcd93670d87960bd25192a99abe0f42",
+ "versionCode": 189,
+ "versionName": "9.1"
 }
