@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v9.5 GitHub melding weg geen balk; web v4.2; pakket zelfde",
- "sha256": "cf7b1e2a2df390ba0d7cdd8405e616fe95a6c19d5e6a4b28f77464966771e0aa",
- "versionCode": 193,
- "versionName": "9.5"
+ "notes": "Action Center v9.6 alleen X snel deze chat verder chat RR groot vak; web v4.3; pakket zelfde",
+ "sha256": "f30977d119750f8c3c0ac9eb861080dbd9b58a7be0c249199f7901dd5c6e4b62",
+ "versionCode": 194,
+ "versionName": "9.6"
 }
