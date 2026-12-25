@@ -10,7 +10,7 @@
    ],
    "id": "sleutel-invullen-tablet-20261225-1029",
    "tekst": "Tablet: sleutel invullen in Action Center, daarna Live testen.",
-   "titel": "Sleutel invullen — tablet",
+   "titel": "Sleutel invullen \u2014 tablet",
    "totMs": 1798412340000,
    "type": "algemeen",
    "uitleg": "1) Deelcode plakken onder Sleutel en Deelcode bewaren. 2) Kijk of Sleutel ontbreekt verdwijnt (sleutel komt versleuteld mee). 3) Zo niet: Sleutel halen bij Google AI Studio, plakken, Sleutel bewaren. 4) Test Live: vraag Wat moet ik nog doen.",
@@ -25,9 +25,9 @@
   {
    "apparaat": "",
    "details": [
-    "GitHub-toestemming wordt ook in Action Center getoond. Tik op de GitHub-balk in Action Center, Muse-app opent, tik daar Toestaan."
+    "GitHub-toestemming wordt ook in Action Center getoond. Tik op de GitHub-balk in Action Center, Muse-app opent, tik daar Toestaan. RR omlaag vegen haalt meldingen direct vers op."
    ],
-   "id": "github-toestemming-v91-20261225",
+   "id": "github-toestemming-v92-20261225",
    "tekst": "GitHub toestemming: tik balk in Action Center, Muse opent voor Toestaan.",
    "titel": "GitHub toestemming in Action Center",
    "totMs": 1798498740000,
@@ -43,34 +43,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.1. Test: Praat met Muse kaal zonder animatie, potlood/microfoon, X rechtsboven snel chat, Hallo direct."
+    "Tik op deze stap, Drive opent. Installeer v9.2. Test: RR omlaag vegen updates/meldingen direct, RR knop, app-icoon RR."
    ],
-   "id": "update-v91-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v9.1 installeren.",
-   "titel": "Action Center v9.1 installeren — telefoon",
+   "id": "update-v92-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v9.2 installeren.",
+   "titel": "Action Center v9.2 installeren \u2014 telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.1 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1J_151_kc8HGoYuaNdNKn_vOoakZ4AtSM/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.2 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1TF1BRyn8oG4fX2xIb16Rjctn6N95oXgy/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1J_151_kc8HGoYuaNdNKn_vOoakZ4AtSM/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1TF1BRyn8oG4fX2xIb16Rjctn6N95oXgy/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.1. Test: Praat met Muse kaal zonder animatie, potlood/microfoon, X rechtsboven snel chat, Hallo direct."
+    "Tik op deze stap, Drive opent. Installeer v9.2. Test: RR omlaag vegen updates/meldingen direct, RR knop, app-icoon RR."
    ],
-   "id": "update-v91-tablet-20261225",
-   "tekst": "Tablet: Action Center v9.1 installeren.",
-   "titel": "Action Center v9.1 installeren — tablet",
+   "id": "update-v92-tablet-20261225",
+   "tekst": "Tablet: Action Center v9.2 installeren.",
+   "titel": "Action Center v9.2 installeren \u2014 tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.1 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1J_151_kc8HGoYuaNdNKn_vOoakZ4AtSM/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.2 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1TF1BRyn8oG4fX2xIb16Rjctn6N95oXgy/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1J_151_kc8HGoYuaNdNKn_vOoakZ4AtSM/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1TF1BRyn8oG4fX2xIb16Rjctn6N95oXgy/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
