@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "v7.7 typen in webscherm: typeveld in gesprek-omhulsel, Muse-opdracht paars / Live getypte tekst; web v2.6",
- "sha256": "6e67ca4b6785b7a08a897ca93dbb76575799e1f42b9138925ae64db2bf051b2b",
- "versionCode": 175,
- "versionName": "7.7"
+ "notes": "v8.4 tekstvak max foto-grootte scrollbaar, Praat met Muse knop boven zichtbaar, kruisje direct Muse-chat; openen tekstvak dicht, knop opent blauw zonder animatie, Hallo direct antwoord; Fleur roze, Muse paars, standaard blauw; web v3.1",
+ "sha256": "cc31687cf7a8a57a8e202e2efa831b4bb558af31f632c42fe4839baf616a9214",
+ "versionCode": 182,
+ "versionName": "8.4"
 }
