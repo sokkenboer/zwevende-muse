@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "v8.4 tekstvak max foto-grootte scrollbaar, Praat met Muse knop boven zichtbaar, kruisje direct Muse-chat; openen tekstvak dicht, knop opent blauw zonder animatie, Hallo direct antwoord; Fleur roze, Muse paars, standaard blauw; web v3.1",
- "sha256": "cc31687cf7a8a57a8e202e2efa831b4bb558af31f632c42fe4839baf616a9214",
- "versionCode": 182,
- "versionName": "8.4"
+ "notes": "v8.5 muisje zonder animatie, tekstvak kaal alleen potlood+microfoon (dicteren), geen tekst/iconen verder, kruisje vrij boven tekstvak naar Muse-chat; openen dicht knop opent blauw scrollbaar; web v3.2",
+ "sha256": "6ec4c2d3fd573090c261642bd44ce0a2a978727a6742c4ce2121107d56ae3562",
+ "versionCode": 183,
+ "versionName": "8.5"
 }

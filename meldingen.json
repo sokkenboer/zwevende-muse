@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v8.4 op je telefoon en open hem daarna. Nieuw: tekstvak maximaal foto-grootte en scrollbaar, Praat met Muse knop boven zichtbaar, kruisje toont direct de Muse-chat. Test: open Zwevende, geen tekstvak; tik Praat met Muse, tekstvak opent blauw zonder animatie; typ Hallo, antwoord meteen; tik kruisje, Muse-chat direct in beeld."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v8.5 op je telefoon en open hem daarna. Nieuw: muisje zonder animatie, tekstvak kaal alleen potlood en microfoon, geen tekst of iconen verder, kruisje helemaal vrij boven het tekstvak. Test: tik Praat met Muse, tekstvak blauw kaal; tik microfoon en zeg iets, tekst komt in het vak; tik kruisje, Muse-chat direct in beeld."
    ],
-   "id": "update-v84-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v8.4 installeren.",
-   "titel": "Zwevende Muis v8.4 installeren — telefoon",
+   "id": "update-v85-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v8.5 installeren.",
+   "titel": "Zwevende Muis v8.5 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.4 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1feqdEm-0SJLmfkdifsxp0PescghJFrSG/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v8.5 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1DkQf6fLYB-vbYhVhLdSzi-k4fm8HtKjN/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1feqdEm-0SJLmfkdifsxp0PescghJFrSG/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1DkQf6fLYB-vbYhVhLdSzi-k4fm8HtKjN/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v8.4 op je tablet en open hem daarna. Nieuw: tekstvak maximaal foto-grootte en scrollbaar, Praat met Muse knop boven zichtbaar, kruisje toont direct de Muse-chat. Test: open Zwevende, geen tekstvak; tik Praat met Muse, tekstvak opent blauw zonder animatie; typ Hallo, antwoord meteen; tik kruisje, Muse-chat direct in beeld."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v8.5 op je tablet en open hem daarna. Nieuw: muisje zonder animatie, tekstvak kaal alleen potlood en microfoon, geen tekst of iconen verder, kruisje helemaal vrij boven het tekstvak. Test: tik Praat met Muse, tekstvak blauw kaal; tik microfoon en zeg iets, tekst komt in het vak; tik kruisje, Muse-chat direct in beeld."
    ],
-   "id": "update-v84-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v8.4 installeren.",
-   "titel": "Zwevende Muis v8.4 installeren — tablet",
+   "id": "update-v85-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v8.5 installeren.",
+   "titel": "Zwevende Muis v8.5 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.4 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1feqdEm-0SJLmfkdifsxp0PescghJFrSG/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v8.5 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1DkQf6fLYB-vbYhVhLdSzi-k4fm8HtKjN/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1feqdEm-0SJLmfkdifsxp0PescghJFrSG/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1DkQf6fLYB-vbYhVhLdSzi-k4fm8HtKjN/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
