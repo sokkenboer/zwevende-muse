@@ -25,36 +25,54 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v8.5 op je telefoon en open hem daarna. Nieuw: muisje zonder animatie, tekstvak kaal alleen potlood en microfoon, geen tekst of iconen verder, kruisje helemaal vrij boven het tekstvak. Test: tik Praat met Muse, tekstvak blauw kaal; tik microfoon en zeg iets, tekst komt in het vak; tik kruisje, Muse-chat direct in beeld."
+    "Tik op deze stap, Drive opent. Installeer v8.6. Test: Praat met Muse openen alleen potlood+microfoon, swipe omlaag terug Muis, potlood opent groter kaal blauw vak, Hallo antwoord zonder Muse: ervoor en geen timeout, X rechtsboven direct chat."
    ],
-   "id": "update-v85-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v8.5 installeren.",
-   "titel": "Zwevende Muis v8.5 installeren — telefoon",
+   "id": "update-v86-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v8.6 installeren.",
+   "titel": "Zwevende Muis v8.6 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.5 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1DkQf6fLYB-vbYhVhLdSzi-k4fm8HtKjN/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v8.6 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1XHgueAOGq_un8nxviKJ5ulqzlJwglVdU/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1DkQf6fLYB-vbYhVhLdSzi-k4fm8HtKjN/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1XHgueAOGq_un8nxviKJ5ulqzlJwglVdU/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v8.5 op je tablet en open hem daarna. Nieuw: muisje zonder animatie, tekstvak kaal alleen potlood en microfoon, geen tekst of iconen verder, kruisje helemaal vrij boven het tekstvak. Test: tik Praat met Muse, tekstvak blauw kaal; tik microfoon en zeg iets, tekst komt in het vak; tik kruisje, Muse-chat direct in beeld."
+    "Tik op deze stap, Drive opent. Installeer v8.6. Test: Praat met Muse openen alleen potlood+microfoon, swipe omlaag terug Muis, potlood opent groter kaal blauw vak, Hallo antwoord zonder Muse: ervoor en geen timeout, X rechtsboven direct chat."
    ],
-   "id": "update-v85-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v8.5 installeren.",
-   "titel": "Zwevende Muis v8.5 installeren — tablet",
+   "id": "update-v86-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v8.6 installeren.",
+   "titel": "Zwevende Muis v8.6 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.5 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1DkQf6fLYB-vbYhVhLdSzi-k4fm8HtKjN/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v8.6 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1XHgueAOGq_un8nxviKJ5ulqzlJwglVdU/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1DkQf6fLYB-vbYhVhLdSzi-k4fm8HtKjN/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1XHgueAOGq_un8nxviKJ5ulqzlJwglVdU/view?usp=drivesdk"
    ],
    "vanafMs": 0
+  },
+  {
+   "apparaat": "",
+   "details": [
+    "GitHub-toestemming wordt ook in Muis getoond. Tik op de GitHub-balk in Muis, Muse-app opent, tik daar Toestaan."
+   ],
+   "id": "github-toestemming-v86-20261225",
+   "tekst": "GitHub toestemming: tik balk in Muis, Muse opent voor Toestaan.",
+   "titel": "GitHub toestemming in Muis",
+   "totMs": 1798498740000,
+   "type": "github",
+   "uitleg": "Tik op de GitHub-balk in Muis. Muse-app opent; tik daar Toestaan.",
+   "url": "",
+   "urls": [
+    ""
+   ],
+   "vanafMs": 0,
+   "vraag": "github"
   }
  ]
 }
