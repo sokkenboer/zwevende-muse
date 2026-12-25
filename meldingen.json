@@ -10,7 +10,7 @@
    ],
    "id": "sleutel-invullen-tablet-20261225-1029",
    "tekst": "Tablet: sleutel invullen in Action Center, daarna Live testen.",
-   "titel": "Sleutel invullen — tablet",
+   "titel": "Sleutel invullen \u2014 tablet",
    "totMs": 1798412340000,
    "type": "algemeen",
    "uitleg": "1) Deelcode plakken onder Sleutel en Deelcode bewaren. 2) Kijk of Sleutel ontbreekt verdwijnt (sleutel komt versleuteld mee). 3) Zo niet: Sleutel halen bij Google AI Studio, plakken, Sleutel bewaren. 4) Test Live: vraag Wat moet ik nog doen.",
@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.6. Test: Praat met Muse potlood groot vak, Hallo direct, alleen X snel naar deze chat."
+    "Tik op deze stap, Drive opent. Installeer v9.7. Test: Praat met Muse, potlood balk vrij boven toetsenbord, kader niet leeg groot, microfoon balk weg, X snel naar deze chat."
    ],
-   "id": "update-v96-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v9.6 installeren.",
-   "titel": "Action Center v9.6 installeren — telefoon",
+   "id": "update-v97-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v9.7 installeren.",
+   "titel": "Action Center v9.7 installeren \u2014 telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.6 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1y-4gmr7dJl1uUJlK9EKiJ3RAzNwY74g5/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.7 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1Ok4I_Qsi4dPDdeS0-v7dHOAOutPRYSgI/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1y-4gmr7dJl1uUJlK9EKiJ3RAzNwY74g5/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1Ok4I_Qsi4dPDdeS0-v7dHOAOutPRYSgI/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.6. Test: Praat met Muse potlood groot vak, Hallo direct, alleen X snel naar deze chat."
+    "Tik op deze stap, Drive opent. Installeer v9.7. Test: Praat met Muse, potlood balk vrij boven toetsenbord, kader niet leeg groot, microfoon balk weg, X snel naar deze chat."
    ],
-   "id": "update-v96-tablet-20261225",
-   "tekst": "Tablet: Action Center v9.6 installeren.",
-   "titel": "Action Center v9.6 installeren — tablet",
+   "id": "update-v97-tablet-20261225",
+   "tekst": "Tablet: Action Center v9.7 installeren.",
+   "titel": "Action Center v9.7 installeren \u2014 tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.6 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1y-4gmr7dJl1uUJlK9EKiJ3RAzNwY74g5/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.7 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1Ok4I_Qsi4dPDdeS0-v7dHOAOutPRYSgI/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1y-4gmr7dJl1uUJlK9EKiJ3RAzNwY74g5/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1Ok4I_Qsi4dPDdeS0-v7dHOAOutPRYSgI/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
