@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "v7.5 stap-klik fix + web v2.4: lichtblauwe stap opent Drive extern met status, urls[0] fallback",
- "sha256": "284e5c4c31f1d1f7c6f290a23c4544c2c26c7d98022c64a539ab65bd2d4dc3e6",
- "versionCode": 173,
- "versionName": "7.5"
+ "notes": "v7.6 kleur: muisje standaard blauw, Fleur roze bloemetje geen naam, Muse paars; sluiten/opnieuw blauw; web v2.5",
+ "sha256": "e1a5e3935e10cb47fe7ad93293bbab09a80ac84f963b6f52ff04e3fa1ff586e3",
+ "versionCode": 174,
+ "versionName": "7.6"
 }

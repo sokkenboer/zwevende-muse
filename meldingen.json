@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.5 op je telefoon en open hem daarna. Nieuw: lichtblauwe stap-knop opent Drive echt (status Drive opent), detail ook aanklikbaar. Test: tik de stap en kijk of Drive opent."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.6 op je telefoon en open hem daarna. Nieuw: muisje standaard blauw, Fleur roze met bloemetje (geen naam), Muse paars. Sluiten en opnieuw openen is weer blauw. Test: open muisje (blauw), zeg Fleur (roze), zeg Muse (paars)."
    ],
-   "id": "update-v75-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v7.5 installeren.",
-   "titel": "Zwevende Muis v7.5 installeren — telefoon",
+   "id": "update-v76-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v7.6 installeren.",
+   "titel": "Zwevende Muis v7.6 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v7.5 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1F387MjwJd0FWacBMFQ170NXp0a4w1a_s/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v7.6 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1yDWMjZWDaUBo6MVocPYIQy9u9jOSggB9/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1F387MjwJd0FWacBMFQ170NXp0a4w1a_s/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1yDWMjZWDaUBo6MVocPYIQy9u9jOSggB9/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.5 op je tablet en open hem daarna. Nieuw: lichtblauwe stap-knop opent Drive echt (status Drive opent), detail ook aanklikbaar. Test: tik de stap en kijk of Drive opent."
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.6 op je tablet en open hem daarna. Nieuw: muisje standaard blauw, Fleur roze met bloemetje (geen naam), Muse paars. Sluiten en opnieuw openen is weer blauw. Test: open muisje (blauw), zeg Fleur (roze), zeg Muse (paars)."
    ],
-   "id": "update-v75-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v7.5 installeren.",
-   "titel": "Zwevende Muis v7.5 installeren — tablet",
+   "id": "update-v76-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v7.6 installeren.",
+   "titel": "Zwevende Muis v7.6 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v7.5 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1F387MjwJd0FWacBMFQ170NXp0a4w1a_s/view?usp=drivesdk",
+   "uitleg": "1) Zwevende Muis v7.6 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1yDWMjZWDaUBo6MVocPYIQy9u9jOSggB9/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1F387MjwJd0FWacBMFQ170NXp0a4w1a_s/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1yDWMjZWDaUBo6MVocPYIQy9u9jOSggB9/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
