@@ -1,1 +1,58 @@
-{"meldingen": [{"apparaat": "tablet", "details": ["Open Zwevende Muis, tik Sleutel. Plak je deelcode in het onderste veld en tik Deelcode bewaren.", "Kijk of de rode tekst Sleutel ontbreekt verdwijnt. De sleutel komt versleuteld mee via de deelcode.", "Staat Sleutel ontbreekt er nog: tik Sleutel halen bij Google AI Studio, kopieer je sleutel, plak hem in het bovenste veld en tik Sleutel bewaren.", "Tik Live en vraag: Wat moet ik nog doen? Je hoort het antwoord en ziet het in de bubbel."], "id": "sleutel-invullen-tablet-20261225-1029", "tekst": "Tablet: sleutel invullen in Zwevende Muis, daarna Live testen.", "titel": "Sleutel invullen \u2014 tablet", "totMs": 1798412340000, "type": "algemeen", "uitleg": "1) Deelcode plakken onder Sleutel en Deelcode bewaren. 2) Kijk of Sleutel ontbreekt verdwijnt (sleutel komt versleuteld mee). 3) Zo niet: Sleutel halen bij Google AI Studio, plakken, Sleutel bewaren. 4) Test Live: vraag Wat moet ik nog doen.", "urls": ["", "", "https://aistudio.google.com/apikey", ""], "vanafMs": 0}, {"apparaat": "telefoon", "details": ["Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.1 op je telefoon en open hem daarna. Nieuw: secties openen in het webscherm (v2.1). Test: tik Sleutel open en kijk of Sleutel wijzigen \u2713 / Deelcode wijzigen \u2713 er staat; tik Update en zet Webscherm aan/uit uit en weer aan."], "id": "update-v71-telefoon-20261225", "tekst": "Telefoon: Zwevende Muis v7.1 installeren.", "titel": "Zwevende Muis v7.1 installeren \u2014 telefoon", "totMs": 1798498740000, "type": "algemeen", "uitleg": "1) Zwevende Muis v7.1 installeren via Drive.", "urls": ["https://drive.google.com/file/d/1KDdz8jg0Jhz7K7wG2b-hyGvkhIqkZbfC/view?usp=drivesdk"], "vanafMs": 0}, {"apparaat": "tablet", "details": ["Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.1 op je tablet en open hem daarna. Nieuw: secties openen in het webscherm (v2.1). Test: tik Sleutel open en kijk of Sleutel wijzigen \u2713 / Deelcode wijzigen \u2713 er staat; tik Update en zet Webscherm aan/uit uit en weer aan."], "id": "update-v71-tablet-20261225", "tekst": "Tablet: Zwevende Muis v7.1 installeren.", "titel": "Zwevende Muis v7.1 installeren \u2014 tablet", "totMs": 1798498740000, "type": "algemeen", "uitleg": "1) Zwevende Muis v7.1 installeren via Drive.", "urls": ["https://drive.google.com/file/d/1KDdz8jg0Jhz7K7wG2b-hyGvkhIqkZbfC/view?usp=drivesdk"], "vanafMs": 0}]}
+{
+ "meldingen": [
+  {
+   "apparaat": "tablet",
+   "details": [
+    "Open Zwevende Muis, tik Sleutel. Plak je deelcode in het onderste veld en tik Deelcode bewaren.",
+    "Kijk of de rode tekst Sleutel ontbreekt verdwijnt. De sleutel komt versleuteld mee via de deelcode.",
+    "Staat Sleutel ontbreekt er nog: tik Sleutel halen bij Google AI Studio, kopieer je sleutel, plak hem in het bovenste veld en tik Sleutel bewaren.",
+    "Tik Live en vraag: Wat moet ik nog doen? Je hoort het antwoord en ziet het in de bubbel."
+   ],
+   "id": "sleutel-invullen-tablet-20261225-1029",
+   "tekst": "Tablet: sleutel invullen in Zwevende Muis, daarna Live testen.",
+   "titel": "Sleutel invullen — tablet",
+   "totMs": 1798412340000,
+   "type": "algemeen",
+   "uitleg": "1) Deelcode plakken onder Sleutel en Deelcode bewaren. 2) Kijk of Sleutel ontbreekt verdwijnt (sleutel komt versleuteld mee). 3) Zo niet: Sleutel halen bij Google AI Studio, plakken, Sleutel bewaren. 4) Test Live: vraag Wat moet ik nog doen.",
+   "urls": [
+    "",
+    "",
+    "https://aistudio.google.com/apikey",
+    ""
+   ],
+   "vanafMs": 0
+  },
+  {
+   "apparaat": "telefoon",
+   "details": [
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.2 op je telefoon en open hem daarna. Fix: Start zweven sluit niet meer af, titel Zwevende Muis v2.2 web volledig zichtbaar, Bezig verdwijnt. Test: tik Start zweven, muisje verschijnt en blijft; tik op muisje, ze opent en sluit niet af."
+   ],
+   "id": "update-v72-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v7.2 installeren.",
+   "titel": "Zwevende Muis v7.2 installeren — telefoon",
+   "totMs": 1798498740000,
+   "type": "algemeen",
+   "uitleg": "1) Zwevende Muis v7.2 installeren via Drive.",
+   "urls": [
+    "https://drive.google.com/file/d/1ZuJLVyho_2kFMs4sVpvw5ROZXVHfTY6J/view?usp=drivesdk"
+   ],
+   "vanafMs": 0
+  },
+  {
+   "apparaat": "tablet",
+   "details": [
+    "Tik op deze stap, Drive opent. Installeer Zwevende Muis v7.2 op je tablet en open hem daarna. Fix: Start zweven sluit niet meer af, titel Zwevende Muis v2.2 web volledig zichtbaar, Bezig verdwijnt. Test: tik Start zweven, muisje verschijnt en blijft; tik op muisje, ze opent en sluit niet af."
+   ],
+   "id": "update-v72-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v7.2 installeren.",
+   "titel": "Zwevende Muis v7.2 installeren — tablet",
+   "totMs": 1798498740000,
+   "type": "algemeen",
+   "uitleg": "1) Zwevende Muis v7.2 installeren via Drive.",
+   "urls": [
+    "https://drive.google.com/file/d/1ZuJLVyho_2kFMs4sVpvw5ROZXVHfTY6J/view?usp=drivesdk"
+   ],
+   "vanafMs": 0
+  }
+ ]
+}
