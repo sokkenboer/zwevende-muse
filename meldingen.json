@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.8. Test: Praat met Muse animatie blijft Live direct, log-icoon naast X, X chat in RR vak, weer in Enschede direct."
+    "Tik op deze stap, Drive opent. Installeer v9.9. Test: RR openen muisje standaard uit, Start zweven, lang indrukken zwevende knop optie venster App openen Stop zweven Sluiten."
    ],
-   "id": "update-v98-telefoon-20261225",
-   "tekst": "Telefoon: Action Center v9.8 installeren.",
-   "titel": "Action Center v9.8 installeren \u2014 telefoon",
+   "id": "update-v99-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v9.9 installeren.",
+   "titel": "Action Center v9.9 installeren \u2014 telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.8 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1ZvEGnbHB0T6SIggA7ADERRjDmXhNyCDY/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.9 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1VbtiHj6-2DUKfpkU7b26x1PjiibabKFZ/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1ZvEGnbHB0T6SIggA7ADERRjDmXhNyCDY/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1VbtiHj6-2DUKfpkU7b26x1PjiibabKFZ/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v9.8. Test: Praat met Muse animatie blijft Live direct, log-icoon naast X, X chat in RR vak, weer in Enschede direct."
+    "Tik op deze stap, Drive opent. Installeer v9.9. Test: RR openen muisje standaard uit, Start zweven, lang indrukken zwevende knop optie venster App openen Stop zweven Sluiten."
    ],
-   "id": "update-v98-tablet-20261225",
-   "tekst": "Tablet: Action Center v9.8 installeren.",
-   "titel": "Action Center v9.8 installeren \u2014 tablet",
+   "id": "update-v99-tablet-20261225",
+   "tekst": "Tablet: Action Center v9.9 installeren.",
+   "titel": "Action Center v9.9 installeren \u2014 tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v9.8 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1ZvEGnbHB0T6SIggA7ADERRjDmXhNyCDY/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.9 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1VbtiHj6-2DUKfpkU7b26x1PjiibabKFZ/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1ZvEGnbHB0T6SIggA7ADERRjDmXhNyCDY/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1VbtiHj6-2DUKfpkU7b26x1PjiibabKFZ/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
