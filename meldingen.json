@@ -10,7 +10,7 @@
    ],
    "id": "sleutel-invullen-tablet-20261225-1029",
    "tekst": "Tablet: sleutel invullen in Zwevende Muis, daarna Live testen.",
-   "titel": "Sleutel invullen — tablet",
+   "titel": "Sleutel invullen \u2014 tablet",
    "totMs": 1798412340000,
    "type": "algemeen",
    "uitleg": "1) Deelcode plakken onder Sleutel en Deelcode bewaren. 2) Kijk of Sleutel ontbreekt verdwijnt (sleutel komt versleuteld mee). 3) Zo niet: Sleutel halen bij Google AI Studio, plakken, Sleutel bewaren. 4) Test Live: vraag Wat moet ik nog doen.",
@@ -23,45 +23,11 @@
    "vanafMs": 0
   },
   {
-   "apparaat": "telefoon",
-   "details": [
-    "Tik op deze stap, Drive opent. Installeer v8.6. Test: Praat met Muse openen alleen potlood+microfoon, swipe omlaag terug Muis, potlood opent groter kaal blauw vak, Hallo antwoord zonder Muse: ervoor en geen timeout, X rechtsboven direct chat."
-   ],
-   "id": "update-v86-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v8.6 installeren.",
-   "titel": "Zwevende Muis v8.6 installeren — telefoon",
-   "totMs": 1798498740000,
-   "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.6 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1XHgueAOGq_un8nxviKJ5ulqzlJwglVdU/view?usp=drivesdk",
-   "urls": [
-    "https://drive.google.com/file/d/1XHgueAOGq_un8nxviKJ5ulqzlJwglVdU/view?usp=drivesdk"
-   ],
-   "vanafMs": 0
-  },
-  {
-   "apparaat": "tablet",
-   "details": [
-    "Tik op deze stap, Drive opent. Installeer v8.6. Test: Praat met Muse openen alleen potlood+microfoon, swipe omlaag terug Muis, potlood opent groter kaal blauw vak, Hallo antwoord zonder Muse: ervoor en geen timeout, X rechtsboven direct chat."
-   ],
-   "id": "update-v86-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v8.6 installeren.",
-   "titel": "Zwevende Muis v8.6 installeren — tablet",
-   "totMs": 1798498740000,
-   "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.6 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1XHgueAOGq_un8nxviKJ5ulqzlJwglVdU/view?usp=drivesdk",
-   "urls": [
-    "https://drive.google.com/file/d/1XHgueAOGq_un8nxviKJ5ulqzlJwglVdU/view?usp=drivesdk"
-   ],
-   "vanafMs": 0
-  },
-  {
    "apparaat": "",
    "details": [
     "GitHub-toestemming wordt ook in Muis getoond. Tik op de GitHub-balk in Muis, Muse-app opent, tik daar Toestaan."
    ],
-   "id": "github-toestemming-v86-20261225",
+   "id": "github-toestemming-v87-20261225",
    "tekst": "GitHub toestemming: tik balk in Muis, Muse opent voor Toestaan.",
    "titel": "GitHub toestemming in Muis",
    "totMs": 1798498740000,
@@ -73,6 +39,40 @@
    ],
    "vanafMs": 0,
    "vraag": "github"
+  },
+  {
+   "apparaat": "telefoon",
+   "details": [
+    "Tik op deze stap, Drive opent. Installeer v8.7. Test: Hallo en Mop direct antwoord, X rechtsboven zichtbaar, invoerbalk boven toetsenbord, swipe soepeler."
+   ],
+   "id": "update-v87-telefoon-20261225",
+   "tekst": "Telefoon: Zwevende Muis v8.7 installeren.",
+   "titel": "Zwevende Muis v8.7 installeren \u2014 telefoon",
+   "totMs": 1798498740000,
+   "type": "algemeen",
+   "uitleg": "1) Zwevende Muis v8.7 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1dSWj67WTpnUi_28_UtEkEMkviGWfR_1l/view?usp=drivesdk",
+   "urls": [
+    "https://drive.google.com/file/d/1dSWj67WTpnUi_28_UtEkEMkviGWfR_1l/view?usp=drivesdk"
+   ],
+   "vanafMs": 0
+  },
+  {
+   "apparaat": "tablet",
+   "details": [
+    "Tik op deze stap, Drive opent. Installeer v8.7. Test: Hallo en Mop direct antwoord, X rechtsboven zichtbaar, invoerbalk boven toetsenbord, swipe soepeler."
+   ],
+   "id": "update-v87-tablet-20261225",
+   "tekst": "Tablet: Zwevende Muis v8.7 installeren.",
+   "titel": "Zwevende Muis v8.7 installeren \u2014 tablet",
+   "totMs": 1798498740000,
+   "type": "algemeen",
+   "uitleg": "1) Zwevende Muis v8.7 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1dSWj67WTpnUi_28_UtEkEMkviGWfR_1l/view?usp=drivesdk",
+   "urls": [
+    "https://drive.google.com/file/d/1dSWj67WTpnUi_28_UtEkEMkviGWfR_1l/view?usp=drivesdk"
+   ],
+   "vanafMs": 0
   }
  ]
 }

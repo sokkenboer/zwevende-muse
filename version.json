@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "v8.6 openen alleen potlood+microfoon swipe terug Muis, potlood groter kaal blauw X rechtsboven direct chat, antwoord zonder Muse:, geen timeout na Hallo, GitHub toestemming melding in Muis; web v3.3",
- "sha256": "b3906c4a94b070b942e7b04dace49ffbaecffebc83d4f3b3617ac4d7d4c6389b",
- "versionCode": 184,
- "versionName": "8.6"
+ "notes": "v8.7 Hallo+mop direct lokaal, altijd reactie geen stilte, X rechtsboven vrij boven ballon, invoerbalk boven toetsenbord, iconen hoger, swipe soepeler; web v3.4",
+ "sha256": "6279c3cd4753ced32dcd76f3b64faf4add49288ee86f1ddda87e7504b35a3091",
+ "versionCode": 185,
+ "versionName": "8.7"
 }
