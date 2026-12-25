@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "v8.9 tekstveld groter typen, potlood uit beeld, microfoon linkerbovenhoek, alleen updateknop geen tekst eronder; web v3.6",
- "sha256": "e410810147bcefa26a308b742502496b78906dcfc58c3d79971db8bd76e2a3e7",
- "versionCode": 187,
- "versionName": "8.9"
+ "notes": "Action Center v9.0 naam/logo/paarse band; web v3.7; pakket zelfde",
+ "sha256": "e4a5e4326f2060feef9248d19b5875d90dffb29dea3e65f15bfbe0aa16701219",
+ "versionCode": 188,
+ "versionName": "9.0"
 }

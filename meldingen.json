@@ -3,13 +3,13 @@
   {
    "apparaat": "tablet",
    "details": [
-    "Open Zwevende Muis, tik Sleutel. Plak je deelcode in het onderste veld en tik Deelcode bewaren.",
+    "Open Action Center, tik Sleutel. Plak je deelcode in het onderste veld en tik Deelcode bewaren.",
     "Kijk of de rode tekst Sleutel ontbreekt verdwijnt. De sleutel komt versleuteld mee via de deelcode.",
     "Staat Sleutel ontbreekt er nog: tik Sleutel halen bij Google AI Studio, kopieer je sleutel, plak hem in het bovenste veld en tik Sleutel bewaren.",
     "Tik Live en vraag: Wat moet ik nog doen? Je hoort het antwoord en ziet het in de bubbel."
    ],
    "id": "sleutel-invullen-tablet-20261225-1029",
-   "tekst": "Tablet: sleutel invullen in Zwevende Muis, daarna Live testen.",
+   "tekst": "Tablet: sleutel invullen in Action Center, daarna Live testen.",
    "titel": "Sleutel invullen — tablet",
    "totMs": 1798412340000,
    "type": "algemeen",
@@ -25,14 +25,14 @@
   {
    "apparaat": "",
    "details": [
-    "GitHub-toestemming wordt ook in Muis getoond. Tik op de GitHub-balk in Muis, Muse-app opent, tik daar Toestaan."
+    "GitHub-toestemming wordt ook in Action Center getoond. Tik op de GitHub-balk in Action Center, Muse-app opent, tik daar Toestaan."
    ],
-   "id": "github-toestemming-v89-20261225",
-   "tekst": "GitHub toestemming: tik balk in Muis, Muse opent voor Toestaan.",
-   "titel": "GitHub toestemming in Muis",
+   "id": "github-toestemming-v90-20261225",
+   "tekst": "GitHub toestemming: tik balk in Action Center, Muse opent voor Toestaan.",
+   "titel": "GitHub toestemming in Action Center",
    "totMs": 1798498740000,
    "type": "github",
-   "uitleg": "Tik op de GitHub-balk in Muis. Muse-app opent; tik daar Toestaan.",
+   "uitleg": "Tik op de GitHub-balk in Action Center. Muse-app opent; tik daar Toestaan.",
    "url": "",
    "urls": [
     ""
@@ -43,34 +43,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v8.9. Test: potlood typen groter veld, potlood weg, microfoon linkerbovenhoek, X rechtsboven."
+    "Tik op deze stap, Drive opent. Installeer v9.0. Test: Action Center naam, RR-logo ervoor, paarse band gecentreerd."
    ],
-   "id": "update-v89-telefoon-20261225",
-   "tekst": "Telefoon: Zwevende Muis v8.9 installeren.",
-   "titel": "Zwevende Muis v8.9 installeren — telefoon",
+   "id": "update-v90-telefoon-20261225",
+   "tekst": "Telefoon: Action Center v9.0 installeren.",
+   "titel": "Action Center v9.0 installeren — telefoon",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.9 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1OYp7_prUJn-MdoSFW2AbbYPpAA8l2_1y/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.0 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1y2iWbRJG6pMO2vmZuuK9tOqfDm6Xa4bw/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1OYp7_prUJn-MdoSFW2AbbYPpAA8l2_1y/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1y2iWbRJG6pMO2vmZuuK9tOqfDm6Xa4bw/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v8.9. Test: potlood typen groter veld, potlood weg, microfoon linkerbovenhoek, X rechtsboven."
+    "Tik op deze stap, Drive opent. Installeer v9.0. Test: Action Center naam, RR-logo ervoor, paarse band gecentreerd."
    ],
-   "id": "update-v89-tablet-20261225",
-   "tekst": "Tablet: Zwevende Muis v8.9 installeren.",
-   "titel": "Zwevende Muis v8.9 installeren — tablet",
+   "id": "update-v90-tablet-20261225",
+   "tekst": "Tablet: Action Center v9.0 installeren.",
+   "titel": "Action Center v9.0 installeren — tablet",
    "totMs": 1798498740000,
    "type": "algemeen",
-   "uitleg": "1) Zwevende Muis v8.9 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1OYp7_prUJn-MdoSFW2AbbYPpAA8l2_1y/view?usp=drivesdk",
+   "uitleg": "1) Action Center v9.0 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1y2iWbRJG6pMO2vmZuuK9tOqfDm6Xa4bw/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1OYp7_prUJn-MdoSFW2AbbYPpAA8l2_1y/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1y2iWbRJG6pMO2vmZuuK9tOqfDm6Xa4bw/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
