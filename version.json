@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v10.5 mic-uit stopt lopend Live, dicteer-herkenner stopt bij minimaliseren en logknop; web v5.1 ongewijzigd; pakket zelfde",
- "sha256": "480615d17e83e9aef01f4116d8685dd67b4eab4529bed4dcb761027fe5d7352f",
- "versionCode": 203,
- "versionName": "10.5"
+ "notes": "Action Center v10.6 screenshot + tekst + log in muisje zelf, pakket naar Muse bespreken; web v5.1 ongewijzigd; pakket zelfde",
+ "sha256": "b822fe031455e14d209dd239a410a2eea44a836160b4ddc579592dd41fa5c311",
+ "versionCode": 204,
+ "versionName": "10.6"
 }
