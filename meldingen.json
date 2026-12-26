@@ -25,34 +25,34 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v10.4. Test: geen Praat met Muse-knop, Live opent muisje, Start zweven werkt."
+    "Tik op deze stap, Drive opent. Installeer v10.5. Test: start Live, zet daarna Microfoon UIT in Action Center; muisje stopt met luisteren."
    ],
-   "id": "update-v104-telefoon-20261226",
-   "tekst": "Telefoon: Action Center v10.4 installeren.",
-   "titel": "Action Center v10.4 installeren — telefoon",
+   "id": "update-v105-telefoon-20261226",
+   "tekst": "Telefoon: Action Center v10.5 installeren.",
+   "titel": "Action Center v10.5 installeren — telefoon",
    "totMs": 1798671540000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v10.4 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/17cCLXBXVTCNjeRH6zVSIST1R0d6dGyq0/view?usp=drivesdk",
+   "uitleg": "1) Action Center v10.5 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1Uta-RXE2j_NrDnVTA8PY80aGgw16dQKw/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/17cCLXBXVTCNjeRH6zVSIST1R0d6dGyq0/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1Uta-RXE2j_NrDnVTA8PY80aGgw16dQKw/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v10.4. Test: geen Praat met Muse-knop, Live opent muisje, Start zweven werkt."
+    "Tik op deze stap, Drive opent. Installeer v10.5. Test: start Live, zet daarna Microfoon UIT in Action Center; muisje stopt met luisteren."
    ],
-   "id": "update-v104-tablet-20261226",
-   "tekst": "Tablet: Action Center v10.4 installeren.",
-   "titel": "Action Center v10.4 installeren — tablet",
+   "id": "update-v105-tablet-20261226",
+   "tekst": "Tablet: Action Center v10.5 installeren.",
+   "titel": "Action Center v10.5 installeren — tablet",
    "totMs": 1798671540000,
    "type": "algemeen",
-   "uitleg": "1) Action Center v10.4 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/17cCLXBXVTCNjeRH6zVSIST1R0d6dGyq0/view?usp=drivesdk",
+   "uitleg": "1) Action Center v10.5 installeren via Drive.",
+   "url": "https://drive.google.com/file/d/1Uta-RXE2j_NrDnVTA8PY80aGgw16dQKw/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/17cCLXBXVTCNjeRH6zVSIST1R0d6dGyq0/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1Uta-RXE2j_NrDnVTA8PY80aGgw16dQKw/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
