@@ -1,7 +1,7 @@
 {
  "apk": "https://raw.githubusercontent.com/sokkenboer/zwevende-muse/main/Zwevende-Muse.apk.b64",
- "notes": "Action Center v10.6 screenshot + tekst + log in muisje zelf, pakket naar Muse bespreken; web v5.1 ongewijzigd; pakket zelfde",
- "sha256": "b822fe031455e14d209dd239a410a2eea44a836160b4ddc579592dd41fa5c311",
+ "notes": "Action Center v10.6 screenshot + tekst + log in muisje zelf, pakket met Wat moet anders vak + microfoon naar Muse bespreken; web v5.1 ongewijzigd; pakket zelfde",
+ "sha256": "73cc62f5ac4a58424f6d361194abd9cc35531bd4984ff0f6ab1ab41ed521e7fd",
  "versionCode": 204,
  "versionName": "10.6"
 }

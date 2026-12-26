@@ -25,7 +25,7 @@
   {
    "apparaat": "telefoon",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v10.6. Test: open muisje, tik Screenshot + tekst + log, tik Naar Muse en bespreken."
+    "Tik op deze stap, Drive opent. Installeer v10.6. Test: open muisje, tik Screenshot + tekst + log, typ of spreek in Wat moet anders, tik Naar Muse en bespreken."
    ],
    "id": "update-v106-telefoon-20261226",
    "tekst": "Telefoon: Action Center v10.6 installeren.",
@@ -33,16 +33,16 @@
    "totMs": 1798671540000,
    "type": "algemeen",
    "uitleg": "1) Action Center v10.6 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1H8yN5K9QrvircyR5oqTag8aYEboxy2AQ/view?usp=drivesdk",
+   "url": "https://drive.google.com/file/d/1bPzrT2tQ42EB2nsdgezV879JtuBS3LWD/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1H8yN5K9QrvircyR5oqTag8aYEboxy2AQ/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1bPzrT2tQ42EB2nsdgezV879JtuBS3LWD/view?usp=drivesdk"
    ],
    "vanafMs": 0
   },
   {
    "apparaat": "tablet",
    "details": [
-    "Tik op deze stap, Drive opent. Installeer v10.6. Test: open muisje, tik Screenshot + tekst + log, tik Naar Muse en bespreken."
+    "Tik op deze stap, Drive opent. Installeer v10.6. Test: open muisje, tik Screenshot + tekst + log, typ of spreek in Wat moet anders, tik Naar Muse en bespreken."
    ],
    "id": "update-v106-tablet-20261226",
    "tekst": "Tablet: Action Center v10.6 installeren.",
@@ -50,9 +50,9 @@
    "totMs": 1798671540000,
    "type": "algemeen",
    "uitleg": "1) Action Center v10.6 installeren via Drive.",
-   "url": "https://drive.google.com/file/d/1H8yN5K9QrvircyR5oqTag8aYEboxy2AQ/view?usp=drivesdk",
+   "url": "https://drive.google.com/file/d/1bPzrT2tQ42EB2nsdgezV879JtuBS3LWD/view?usp=drivesdk",
    "urls": [
-    "https://drive.google.com/file/d/1H8yN5K9QrvircyR5oqTag8aYEboxy2AQ/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1bPzrT2tQ42EB2nsdgezV879JtuBS3LWD/view?usp=drivesdk"
    ],
    "vanafMs": 0
   }
